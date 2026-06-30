@@ -1,0 +1,17 @@
+com\example\livestock\service\ProductionRecordService.class
+com\example\livestock\repository\FeedRecordRepository.class
+com\example\livestock\model\Animal.class
+com\example\livestock\repository\ProductionRecordRepository.class
+com\example\livestock\model\ProductionRecord.class
+com\example\livestock\controller\HealthRecordController.class
+com\example\livestock\repository\HealthRecordRepository.class
+com\example\livestock\model\HealthRecord.class
+com\example\livestock\model\FeedRecord.class
+com\example\livestock\service\FeedRecordService.class
+com\example\livestock\service\HealthRecordService.class
+com\example\livestock\LivestockApplication.class
+com\example\livestock\controller\FeedRecordController.class
+com\example\livestock\service\AnimalService.class
+com\example\livestock\controller\AnimalController.class
+com\example\livestock\controller\ProductionRecordController.class
+com\example\livestock\repository\AnimalRepository.class
